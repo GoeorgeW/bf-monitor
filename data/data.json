@@ -3,7 +3,7 @@
   "ntfy_topic": "bf-a88fa67f4281b66a",
   "notify_min_drop": true
  },
- "updated": "2026-12-07T00:49:25+00:00",
+ "updated": "2026-12-07T09:15:27+00:00",
  "products": [
   {
    "id": 7,
@@ -224,9 +224,13 @@
     {
      "t": "2026-12-07T00:49:25+00:00",
      "p": 159.99
+    },
+    {
+     "t": "2026-12-07T09:15:27+00:00",
+     "p": 159.99
     }
    ],
-   "last_checked": "2026-12-07T00:49:25+00:00",
+   "last_checked": "2026-12-07T09:15:27+00:00",
    "price": 159.99,
    "currency": "EUR",
    "in_stock": null,
@@ -237,7 +241,7 @@
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/305a75c4-b498-4d8c-a52d-0781dac1c0af/NIKE+ZOOM+VOMERO+5.png",
    "title": "Nike Zoom Vomero 5 Zapatillas - Hombre",
    "min_price": 95.99,
-   "avg_price": 110.78,
+   "avg_price": 111.69,
    "status": {
     "code": "INFLADO",
     "label": "PRECIO INFLADO",
