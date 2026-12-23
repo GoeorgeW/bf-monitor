@@ -3,7 +3,7 @@
   "ntfy_topic": "bf-a88fa67f4281b66a",
   "notify_min_drop": true
  },
- "updated": "2026-12-23T14:32:11+00:00",
+ "updated": "2026-12-23T20:20:22+00:00",
  "products": [
   {
    "id": 7,
@@ -374,7 +374,7 @@
      "p": 159.99
     }
    ],
-   "last_checked": "2026-12-23T14:32:11+00:00",
+   "last_checked": "2026-12-23T20:20:22+00:00",
    "price": 159.99,
    "currency": "EUR",
    "in_stock": null,
